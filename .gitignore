@@ -1,0 +1,20 @@
+# Datos (no se versionan)
+*.csv
+*.csv.gz
+*.zip
+data/
+
+# Salidas generadas por los notebooks
+resultados_xgboost/
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Sistema
+.DS_Store
+Thumbs.db
